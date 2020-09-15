@@ -1,4 +1,4 @@
-Naev planetary classes are based on [Star Trek planetary classes](https://stexpanded.fandom.com/wiki/Planet_classifications).
+Naikari planetary classes are based on [Star Trek planetary classes](https://stexpanded.fandom.com/wiki/Planet_classifications).
 
 Station classes:
 
