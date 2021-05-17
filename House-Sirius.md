@@ -37,19 +37,3 @@ The Touched then leave Crater City, abandoning it completely, leaving its houses
 ## House Sirius: Present day
 
 With the Incident in recent history and the Empire on the decline, House Sirius seems poised to abandon its ancient vows and claim dominance over the galaxy. But curiously, this does not seem to be happening as of yet. Indeed, House Sirius seems to be brooding, turned inwards on itself. The Touched still roam Sirius space, but their numbers are dwindling. The Armed Forces remain effective in thwarting the jealous attempts by House Dvaered to annex some of their world, but even they seem less resolute than they once were. Did whatever caused the Incident also shatter the Sirii's spirits? Or is there something else afoot? At present, nobody knows...
-
-# In-Game Database
-
-The following article is written from an **in-universe** perspective. It may contain biased information or omit facts for dramatic purposes.
-
-## The Nasin
-
-While one would think that all of House Sirius flies under a single banner, this is not true. Just as with most other religions, as House Sirius grew, disagreements in theology or societal structure arose, creating conflict. The largest of the Sirian denominations is the Nasin.
-
-While not officially recognized by the Sirian government - which reports that even Sirichana himself condemns all splinter factions - the Nasin first began showing up on The Wringer, in Suna, around UST 582. In very little time, it had spread to several outlying Sirius systems. No one is actually sure who started the splinter group, but most credit it to the figure Jan Jusi Nikoso; he disappeared shortly after the creation of the Nasin (most likely due to the Sirius Government), so this cannot be verified.
-
-Initially peaceful, the Nasin spread a message conveying that one does not need the Serra or the Touched to worship Sirichana, but rather one could explore their own faith aided by none save Sirichana. They encouraged their converts to follow themselves, guide themselves, and do away with the class system as much as society would allow. They largely met in the homes of volunteers, and did not have a central leader to follow.
-
-After several cycles of peacefully meeting and quietly growing, a man named Theodore Marxus rose to power among the Nasin. After forming his own house church - which rapidly outgrew his small space - he banded together several house churches and built a cathedral in a desolate stretch on his home planet. It quickly became a place of pilgrimage, with Nasin members flocking to it. They quickly overtook the planet, causing the Serra to begin seriously taking notice.
-
-On UST 593, 11 cycles after its inception, the Serra ordered a military strike on the new home planet of the Nasin. The military swooped in, killing all known and professing Nasin, and razed the cathedral to the ground. A subsequent proclamation was spread throughout the Sirian systems: All those not following the Serra were not following Sirichana, and will be labelled heretics and dispensed with. The Nasin were thrown into disarray, but unbeknownst to the Serra, Theodore Marxus and several others had escaped the conflict, vowing to repay House Sirius for its wrongdoing.
