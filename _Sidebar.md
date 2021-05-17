@@ -14,7 +14,6 @@
 * [[Galactic Pirates]]
 * [[The Collective]]
 * [[Spoilers]]
-  * [[Notable Characters]]
 
 ### Manual
 
