@@ -16,7 +16,7 @@
 * [[Spoilers]]
   * [[Notable Characters]]
 
-### [[Manual]]
+### Manual
 
 * [[Planetary Classes]]
 * [[Universal Synchronized Time]]
