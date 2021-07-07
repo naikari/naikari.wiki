@@ -1,4 +1,4 @@
-The Frontier Alliance is a minor faction in Naev.
+The Frontier Alliance is a major faction in Naikari.
 
 # The Facts
 
