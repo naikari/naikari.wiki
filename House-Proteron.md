@@ -1,4 +1,4 @@
-House Proteron was a historical faction in the history of Naev.
+House Proteron was a historical faction in the history of Naikari.
 
 # The Facts
 
