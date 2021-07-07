@@ -1,4 +1,4 @@
-The Collective is a minor faction in Naev.
+The Collective is a minor faction in Naikari.
 
 # The Facts
 
