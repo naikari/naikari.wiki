@@ -1,4 +1,4 @@
-This page documents spoilerific things related to Naev's lore.
+This page documents spoilerific things related to Naikari's lore.
 
 Again, just to make sure this is perfectly clear:
 
