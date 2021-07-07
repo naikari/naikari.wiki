@@ -1,4 +1,4 @@
-The House Za'lek is a major faction in Naev.
+The House Za'lek is a major faction in Naikari.
 
 # The Facts
 
