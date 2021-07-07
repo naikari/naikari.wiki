@@ -1,4 +1,4 @@
-The House Sirius is one of the major factions in Naev.
+The House Sirius is one of the major factions in Naikari.
 
 # The Facts
 
