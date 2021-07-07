@@ -1,4 +1,4 @@
-The Soromid are a major faction in Naev.
+The Soromid are a major faction in Naikari.
 
 # The Facts
 
