@@ -1,4 +1,4 @@
-The House Goddard is a minor faction of Naev.
+House Goddard is a minor faction of Naikari.
 
 # The Facts
 
