@@ -1,4 +1,4 @@
-The Frontier Liberation Front or FLF is one of the minor factions in Naev.
+The Frontier Liberation Front or FLF is one of the minor factions in Naikari.
 
 # The Facts
 
