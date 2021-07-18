@@ -107,4 +107,4 @@ For (much) more, see the full [Lua API][lua-api] documentation.
 ## How can I translate Naikari to my language?
 Naikari uses gettext for translation. The translation files are found in the `po` subdirectory.
 
-[lua-api]: <https://naev.org/api> "Naev Lua API"
+[lua-api]: <https://naikari.github.io/lua> "Naikari Lua API"
