@@ -19,3 +19,4 @@
 
 * [[Planetary Classes]]
 * [[Universal Synchronized Time]]
+* [[FAQ]]
