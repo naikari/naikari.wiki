@@ -3,34 +3,42 @@ This is a short guide to compiling Naikari on Linux systems.
 # Dependencies
 First install the Naikari dependencies. They should be fairly common on most systems. They are:
 
-* SDL
+* SDL 2
+* SDL2_image
 * OpenGL
+* libwebp
 * libxml 2
 * Freetype 2
 * libpng 1.2
 * OpenAL
 * libvorbis
 * binutils
-* libzip
+
+Building is faster if these are also available:
+
+* GLPK
+* LuaJIT
+* physfs
+* SuiteSparse (cholmod, cxsparse)
 
 ## Debian Wheezy, Ubuntu 14.04 and Newer
-Naikari's official binaries use SDL 2, available since Ubuntu 14.04 and Debian Wheezy (via wheezy-backports).
-
-Dependencies for Naikari can be installed with:
+Runtime dependencies for Naikari can be installed with:
 
 ```sh
 apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 libgl1-mesa-dri \
-  libxml2 libfreetype6 libpng-dev libopenal1 libvorbis0a libzip2
+  libxml2 libfreetype6 libpng-dev libopenal1 libvorbis0a libzip2 libphysfs1 libwebp6 libcholmod3 libcxsparse3 libopenblas-base
 ```
 
 For compiling, you'll need the additional:
 
 ```sh
 apt-get install build-essential automake libsdl2-dev libsdl2-image-dev \
-  libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng12-dev libopenal-dev \
+  libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libopenal-dev \
   libvorbis-dev binutils-dev libzip-dev libiberty-dev autopoint intltool \
-  autoconf-archive libfontconfig1-dev itstool
+  autoconf-archive libfontconfig1-dev itstool libphysfs-dev libopenblas-dev libsuitesparse-dev
 ```
+
+You'll also want libglpk-dev (if your OS has a good one -- 4.65 in Ubuntu 18.04 appears to be defective). Otherwise, you'll need to use the included SuiteSparse package (Meson option: `--force-fallback-for=glpk,SuiteSparse`), or `export CPPFLAGS=-I/usr/include/suitesparse` before configuring Meson.
 
 ## Gentoo
 
@@ -63,7 +71,7 @@ sudo dnf install meson ninja-build gcc
 Then, install the dependencies:
 
 ```sh
-sudo dnf install binutils-devel fontconfig-devel freetype-devel libpng12-devel libxml2-devel \
+sudo dnf install binutils-devel fontconfig-devel freetype-devel glpk-devel libpng12-devel libxml2-devel \
   libvorbis-devel libwebp-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
 ```
 
