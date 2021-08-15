@@ -26,6 +26,14 @@ The software implementation of OpenGL on Windows supports multi-texturing incorr
 
 To remedy this, you can install the official drivers for your graphics hardware, or you can disable interpolation and engine glow in the video tab of the options menu.
 
+# My GPU is too old for Naikari or doesn't render Naikari properly.
+
+While not ideal, you can run Naikari in software mode if absolutely necessary by setting the `LIBGL_ALWAYS_SOFTWARE` environment variable to `true`. For example, if you are on Linux and built the game from source, you might do the following:
+
+```sh
+LIBGL_ALWAYS_SOFTWARE=true ./naikari.sh
+```
+
 # General
 ## Will there be multiplayer?
 In short, no. Naikari is designed in such a way that the rate of passage of time is routinely adjusted as a part of its normal gameplay. This makes any sort of multiplayer impractical without completely redesigning the game. Endless Sky, whose design is somewhat similar to Naikari's, is likely more suited to being turned into a multiplayer game than Naikari ever will be.
