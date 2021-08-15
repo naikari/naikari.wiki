@@ -26,7 +26,7 @@ The software implementation of OpenGL on Windows supports multi-texturing incorr
 
 To remedy this, you can install the official drivers for your graphics hardware, or you can disable interpolation and engine glow in the video tab of the options menu.
 
-# My GPU is too old for Naikari or doesn't render Naikari properly.
+## My GPU is too old for Naikari or doesn't render Naikari properly.
 
 While not ideal, you can run Naikari in software mode if absolutely necessary by setting the `LIBGL_ALWAYS_SOFTWARE` environment variable to `true`. For example, if you are on Linux and built the game from source, you might do the following:
 
