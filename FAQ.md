@@ -43,6 +43,10 @@ That said, if someone wants to implement it, we are not opposed to accepting a c
 ## Will the game ever be done in 3D?
 Naev, which is upstream of Naikari, has been working on supporting rendering ships as 3-D models. Supposedly the 3-D model rendering works, although sprites are still being used. Naikari will pull further progress from upstream as it comes.
 
+Progress can be followed on this Naev issue, which is tracking the remaining work that has to be done:
+
+https://github.com/naev/naev/issues/1894
+
 ## Launch Options
 
 These are all known launch options for Naikari when run from the commandline:
