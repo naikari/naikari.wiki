@@ -3,42 +3,41 @@ This is a short guide to compiling Naikari on Linux systems.
 # Dependencies
 First install the Naikari dependencies. They should be fairly common on most systems. They are:
 
+* OpenGL
 * SDL 2
 * SDL2_image
-* OpenGL
+* libxml2
+* freetype2
+* libpng
 * libwebp
-* libxml 2
-* Freetype 2
-* libpng 1.2
 * OpenAL
-* libvorbis
+* libvorbis >= 1.2.2
 * binutils
+* intltool
+* python3
+* ninja
 
 Building is faster if these are also available:
 
+* Meson
 * GLPK
 * LuaJIT
 * physfs
 * SuiteSparse (cholmod, cxsparse)
+* libunibreak
 
 ## Debian Wheezy, Ubuntu 14.04 and Newer
-Runtime dependencies for Naikari can be installed with:
+Naikari' compile-time dependencies can be installed in Ubuntu 16.04 and later with:
 
 ```sh
-apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 libgl1-mesa-dri \
-  libxml2 libfreetype6 libpng-dev libopenal1 libvorbis0a libzip2 libphysfs1 libwebp6 libcholmod3 libcxsparse3 libopenblas-base
+sudo apt install build-essential libsdl2-dev libsdl2-image-dev \
+libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libwebp-dev \
+libopenal-dev libvorbis-dev binutils-dev libiberty-dev autopoint intltool \
+libfontconfig-dev python3-pip libglpk-dev libluajit-5.1-dev libphysfs-dev
+sudo pip3 install meson ninja
 ```
 
-For compiling, you'll need the additional:
-
-```sh
-apt-get install build-essential automake libsdl2-dev libsdl2-image-dev \
-  libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libopenal-dev \
-  libvorbis-dev binutils-dev libzip-dev libiberty-dev autopoint intltool \
-  autoconf-archive libfontconfig1-dev itstool libphysfs-dev libopenblas-dev libsuitesparse-dev
-```
-
-You'll also want libglpk-dev (if your OS has a good one -- 4.65 in Ubuntu 18.04 appears to be defective). Otherwise, you'll need to use the included SuiteSparse package (Meson option: `--force-fallback-for=glpk,SuiteSparse`), or `export CPPFLAGS=-I/usr/include/suitesparse` before configuring Meson.
+If your OS's libglpk-dev is not a good one, you'll need to use the included SuiteSparse package (Meson option: `--force-fallback-for=glpk,SuiteSparse`), or `export CPPFLAGS=-I/usr/include/suitesparse` before configuring Meson.
 
 ## Gentoo
 
