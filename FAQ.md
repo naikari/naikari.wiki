@@ -1,7 +1,7 @@
 # Installing and Troubleshooting
 
 ## How can I live on the bleeding edge?
-You can grab nightly releases on the [nightly release](https://github.com/naikari/naikari/releases/tag/nightly) page, which is automatically rebuilt at roughly UTC 04:00 every day. Note that this build is likely to contain some bugs and save files may break in between nightlies.
+You can grab nightly releases on the [nightly release](https://github.com/naikari/naikari/releases/tag/nightly) page, which is automatically rebuilt at roughly UTC 07:00 every day. Note that this build is likely to contain some bugs and save files may break in between nightlies.
 
 ## The game does nothing when I try to run it!
 
