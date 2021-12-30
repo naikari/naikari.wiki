@@ -19,12 +19,6 @@ Please refer to the following [Apple Support Article (HT202491)](https://support
 
 ## Sound doesn't work on Windows.
 Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from [here](https://www.openal.org/downloads/).
-If you're running through Steam, It will be installed for you.
-
-## When I accelerate or fire certain weapons, Naikari crashes. (Windows)
-The software implementation of OpenGL on Windows supports multi-texturing incorrectly, and when interpolation starts, Naikari will crash.
-
-To remedy this, you can install the official drivers for your graphics hardware, or you can disable interpolation and engine glow in the video tab of the options menu.
 
 ## My GPU is too old for Naikari or doesn't render Naikari properly.
 
