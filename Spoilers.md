@@ -44,6 +44,10 @@ Little did the Empire know, however, that [[House Proteron]] was aware of the pr
 
 # The Incident
 
+Soon after House Proteron arose as a powerful economic powerhouse, it began to notice the weakness in the old Empire. By this time House Dvaered and House Sirius had been established, both borne of necessity rather than goodwill on the part of the Emperor, and both effectively reducing the Empire's controlled territory. In addition, House Za'lek wasn't returning on its investment as well as the Imperial bureaucrats had hoped, so the Empire's technological development was not progressing well. Finally, in the eyes of the leaders of House Proteron, the Empire's social model was crassly outdated and inefficient.
+
+Some debate followed, but the consensus was that House Proteron had achieved its original goal, and now it was time for the Empire to make way for the new generation of galactic dominance. But when the Proteron leaders delivered this message to the Emperor, he became furious and ordered all leaders executed. Appalled at this reaction, the Proteron government concluded that the Empire had no intention of honoring the original agreement, thereby forfeiting its claim to the loyalty of House Proteron. There was to be a war of dominance, one House Proteron would surely win.
+
 House Proteron knew that gathering intelligence would be essential if they were to overthrow the Empire and take control of the galaxy for itself. So the Proteron planted several spies in the ranks of the Empire, including one within the upper ranks trusted with the hypergate project, giving them full access to the results of the Empire's research. The Proteron were also able to do their own independent research and build their own secret hypergate.
 
 On UST 593, House Proteron came up with a plan: with the help of their spy, they would hack the system of the Sol hypergate. They would then use their own hypergate to warp into the Sol system, the heart of the Empire, and overwhelm the Empire in an instant shockwave of military might. The Empire would be crushed instantly and the Proteron would assume full control of the galaxy, claiming their rightful spot.
