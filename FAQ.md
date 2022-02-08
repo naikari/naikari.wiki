@@ -28,6 +28,16 @@ While not ideal, you can run Naikari in software mode if absolutely necessary by
 LIBGL_ALWAYS_SOFTWARE=true ./naikari.sh
 ```
 
+# Naikari doesn't run under Wayland
+
+This is a bug with the way SDL and Wayland interact and there's unfortunately nothing Naikari can do differently to prevent this. You may be able to get Naikari to run by running it with `SDL_VIDEODRIVER=wayland`, e.g.:
+
+```sh
+SDL_VIDEODRIVER=wayland ./naikari-0.1.0.AppImage
+```
+
+This will probably work, but colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu.
+
 # General
 ## Will there be multiplayer?
 In short, no. Naikari is designed in such a way that the rate of passage of time is routinely adjusted as a part of its normal gameplay. This makes any sort of multiplayer impractical without completely redesigning the game. Endless Sky, whose design is somewhat similar to Naikari's, is likely more suited to being turned into a multiplayer game than Naikari ever will be.
