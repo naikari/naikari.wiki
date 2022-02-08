@@ -28,7 +28,7 @@ While not ideal, you can run Naikari in software mode if absolutely necessary by
 LIBGL_ALWAYS_SOFTWARE=true ./naikari.sh
 ```
 
-# Naikari doesn't run under Wayland
+## Naikari doesn't run under Wayland
 
 This is a bug with the way SDL and Wayland interact and there's unfortunately nothing Naikari can do differently to prevent this. You may be able to get Naikari to run by running it with `SDL_VIDEODRIVER=wayland`, e.g.:
 
