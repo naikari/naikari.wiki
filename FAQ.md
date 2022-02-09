@@ -30,13 +30,13 @@ LIBGL_ALWAYS_SOFTWARE=true ./naikari.sh
 
 ## Naikari doesn't run under Wayland.
 
-This is a bug outside the scope of the Naev project. We are currently unaware of any steps we can take to avoid this. You will likely be able to get Naikari to run by running it with `SDL_VIDEODRIVER=wayland`, e.g.:
+This is because the latest SDL won't use its Wayland video driver, required to work on Wayland, by default. We are currently unaware of any steps we can take to avoid this. You get Naikari to run in this situation by running it with `SDL_VIDEODRIVER=wayland`, e.g.:
 
 ```sh
 SDL_VIDEODRIVER=wayland ./naikari-0.1.0.AppImage
 ```
 
-This will probably work, but colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu.
+This should work, but colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu.
 
 # General
 ## Will there be multiplayer?
