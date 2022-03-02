@@ -45,11 +45,7 @@ In short, no. Naikari is designed in such a way that the rate of passage of time
 That said, if someone wants to implement it, we are not opposed to accepting a contribution adding either a sort of cooperative gameplay with additional players piloting escort ships, or a sort of deathmatch gameplay mode. These sorts of minor multiplayer additions would be feasible.
 
 ## Will the game ever be done in 3D?
-Naev, which is upstream of Naikari, has been working on supporting rendering ships as 3-D models. Supposedly the 3-D model rendering works, although sprites are still being used. Naikari will attempt pull further progress from upstream as it comes, although our resources are limited and so we are likely to be behind Naev's progress on this. Assistance welcome.
-
-Upstream progress can be followed on this Naev issue, which is tracking the remaining work that has to be done:
-
-https://github.com/naev/naev/issues/1894
+Naev, which is upstream of Naikari, has been working on supporting rendering ships as 3-D models. Supposedly the 3-D model rendering works, although sprites are still being used. We are willing to accept contributions toward fixing remaining problems and pulling improvements to the 3-D code from upstream, but have no plans to directly work on the problem at this time due to limited resources and other tasks being a higher priority.
 
 ## Launch Options
 
