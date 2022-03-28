@@ -56,7 +56,7 @@ However, Naev has changed so much from what it was in version 0.8 that this comp
 
 Naev self-identifies not as a sandbox game, but as an RPG. Historically it's never really played like an RPG and has always played like a sandbox game (much like the game it was originally based on, Escape Velocity), but more recent versions of Naev have been giving a lot of attention to adding RPG elements, in addition to elements from stealth games, visual novels, and even adventure games.
 
-Naikari, on the other hand, is focused on being a solid space trading and mercenary sandbox game. We view the recent additions to Naev to be at best unnecessary, and at worst a form of feature creep which is detrimental to the sandbox gameplay experience. Flashy new features may sound nice on paper, but what is far more important than flashy new features is a cohesive, well-balanced, accessible, and well-designed game. That's what Naikari development focuses on.
+Naikari, on the other hand, is focused on being a solid space trading and mercenary sandbox game. We view the recent additions to Naev to be at best unnecessary, and at worst a form of feature creep which is detrimental to the sandbox gameplay experience. Flashy new features may sound nice on paper, but what is far more important than flashy new features is a cohesive, well-balanced, accessible, and well-designed game.
 
 ## Will there be multiplayer?
 In short, no. Naikari is designed in such a way that the rate of passage of time is routinely adjusted as a part of its normal gameplay. This makes any sort of multiplayer impractical without completely redesigning the game. Endless Sky, whose design is somewhat similar to Naikari's, is likely more suited to being turned into a multiplayer game than Naikari ever will be.
