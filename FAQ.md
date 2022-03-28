@@ -39,6 +39,25 @@ SDL_VIDEODRIVER=wayland ./naikari-0.1.0.AppImage
 This should work, but colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu.
 
 # General
+
+## Why was Naikari forked from Naev?
+
+In short, the reason for the fork is irreconcilable disagreements with Naev's lead developer over the direction the project should go and what kind of game it should be. Naikari is simply us continuing the same work we were doing for Naev previously.
+
+## How does Naikari differ from Naev?
+
+That's a difficult question to answer because Naikari doesn't define itself in relation to the current Naev project. Naikari's only relation to Naev is past versions. In fact, Naikari is so different from current Naev versions that there are significant API incompatibilities between the two, and Naev changes can only rarely be cherry-picked into Naikari without dealing with conflicts and/or causing problems. Overall, it would be much easier to list the similarities between the latest Naev and Naikari than it would be to list the differences.
+
+When we first launched this project, we noted some significant changes made compared to the version of Naev that Naikari was initially based on (which was roughly version 0.8, albeit slightly before then). You can read that list on the version 0.1.0 release page:
+
+https://github.com/naikari/naikari/releases/tag/v0.1.0
+
+However, Naev has changed so much from what it was in version 0.8 that this comparison isn't very useful for the purpose of answering how the two projects are different *now*. In particular, this comparison ignores changes made to the Naev project after we forked which we deliberately chose not to include, such as the stealth system and the visual novel interface. Far more useful would be to note how Naikari's development approach differs from Naev's.
+
+Naev self-identifies not as a sandbox game, but as an RPG. Historically it's never really played like an RPG and has always played like a sandbox game (much like the game it was originally based on, Escape Velocity), but more recent versions of Naev have been giving a lot of attention to adding RPG elements, in addition to elements from stealth games, visual novels, and even adventure games.
+
+Naikari, on the other hand, is focused on being a solid space trading and mercenary sandbox game. We view the recent additions to Naev to be at best unnecessary, and at worst a form of feature creep which is detrimental to the sandbox gameplay experience. Flashy new features may sound nice on paper, but what is far more important than flashy new features is a cohesive, well-balanced, accessible, and well-designed game. Where flashy features conflict with that goal, they should be rejected.
+
 ## Will there be multiplayer?
 In short, no. Naikari is designed in such a way that the rate of passage of time is routinely adjusted as a part of its normal gameplay. This makes any sort of multiplayer impractical without completely redesigning the game. Endless Sky, whose design is somewhat similar to Naikari's, is likely more suited to being turned into a multiplayer game than Naikari ever will be.
 
