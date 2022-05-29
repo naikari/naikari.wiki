@@ -32,7 +32,7 @@ LIBGL_ALWAYS_SOFTWARE=true ./naikari.sh
 
 SDL doesn't use its Wayland video driver by default, but Naikari requires the Wayland video driver when run in a Wayland environment. required to work on Wayland, by default. The reason for this is a bit complicated, but explained in the commit that reverted the change that would have made the Wayland video driver the default ([libsdl-org/SDL@254fcc9](https://github.com/libsdl-org/SDL/commit/254fcc90eb22bb159ab365ad956222a9c5632841)).
 
-For now, if Naikari will not start up for you because you are using Wayland, you can fix the problem by running it with `SDL_VIDEODRIVER=wayland`, e.g.:
+For now, if Naikari will not start up for you because you are using Wayland, you can fix the problem by setting the `SDL_VIDEODRIVER` environment variable to `wayland`, e.g.:
 
 ```sh
 SDL_VIDEODRIVER=wayland ./naikari-0.1.0.AppImage
@@ -124,7 +124,7 @@ Two simple examples:
 player.pay(1000) -- This will give you 1000 credits.
 player.refuel() -- This will fully refuel your ship.
 ```
-... And a slightly more complex set:
+And a slightly more complex set:
 
 ```
 player.pilot():setInvincible() -- Makes you invulnerable until you next reload.
