@@ -3,17 +3,9 @@
 ## How can I live on the bleeding edge?
 You can grab nightly releases on the [nightly release](https://github.com/naikari/naikari/releases/tag/nightly) page, which is automatically rebuilt at roughly UTC 09:00 every day. Note that this build is likely to contain some bugs and save files may break in between nightlies.
 
-## The game does nothing when I try to run it!
-
-If you are running on Linux, you may be missing some dependencies. You can find the list of dependencies on the [Compiling on Linux](https://github.com/naikari/naikari/wiki/Compiling-on-Linux) page. You can use your distribution's package manager to install the dependencies.
-
-If problems persist and you're on Linux or MacOS, start Naikari from a terminal and open a new issue, including Naikari's output.
-
-On Windows, please do the same, but attach the files "stdout.txt" and "stderr.txt", which should be found in `%appdata%\naikari\logs`.
-
 ## I see a warning message and can’t run Naikari on MacOS!
 
-As Naikari is not digitally signed and notarized, or on the Mac App Store you will receive this error.
+As Naikari is not digitally signed and notarized or on the Mac App Store, you will receive this error.
 
 Please refer to the following [Apple Support Article (HT202491)](https://support.apple.com/en-ca/HT202491) to allow you to run Naikari.
 
