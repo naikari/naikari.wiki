@@ -30,13 +30,15 @@ LIBGL_ALWAYS_SOFTWARE=true ./naikari.sh
 
 ## Naikari doesn't run under Wayland.
 
-This is because the latest SDL won't use its Wayland video driver, required to work on Wayland, by default. We are currently unaware of any steps we can take to avoid this. You get Naikari to run in this situation by running it with `SDL_VIDEODRIVER=wayland`, e.g.:
+SDL doesn't use its Wayland video driver by default, but Naikari requires the Wayland video driver when run in a Wayland environment. required to work on Wayland, by default. The reason for this is a bit complicated, but explained in the commit that reverted the change that would have made the Wayland video driver the default (libsdl-org/SDL@254fcc9).
+
+For now, if Naikari will not start up for you because you are using Wayland, you can get fix the problem by running it with `SDL_VIDEODRIVER=wayland`, e.g.:
 
 ```sh
 SDL_VIDEODRIVER=wayland ./naikari-0.1.0.AppImage
 ```
 
-This should work, but colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu.
+This should work, but colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu if it occurs.
 
 # General
 
