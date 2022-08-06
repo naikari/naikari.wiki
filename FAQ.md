@@ -14,10 +14,10 @@ Some Windows sound drivers don't provide OpenAL. If you have no sound, download 
 
 ## My GPU is too old for Naikari or doesn't render Naikari properly.
 
-While not ideal, you can run Naikari in software mode if absolutely necessary by setting the `LIBGL_ALWAYS_SOFTWARE` environment variable to `true`. For example, if you are on Linux and built the game from source, you might do the following:
+While not ideal, you can run Naikari in software mode if absolutely necessary by setting the `LIBGL_ALWAYS_SOFTWARE` environment variable to `true`. For example, if you are on Linux, you might do something like this:
 
 ```sh
-LIBGL_ALWAYS_SOFTWARE=true ./naikari.sh
+LIBGL_ALWAYS_SOFTWARE=true ./naikari-0.1.0.AppImage
 ```
 
 ## Naikari doesn't run under Wayland.
