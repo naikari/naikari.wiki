@@ -18,5 +18,5 @@
 ### Manual
 
 * [[Planetary Classes]]
-* [[Universal Synchronized Time]]
+* [[Galactic Common Time]]
 * [[FAQ]]
