@@ -2,7 +2,7 @@ The Incident is an event in the history of Naev.
 
 # The Facts
 
-At approximately UST 593:3726.4663, Sol - the home planetary system and origin of humanity - was torn apart by a cataclysmic explosion. The explosion ripped through a wide region of the galaxy, vaporizing dozens of stars, tearing [[the Empire]] asunder, completely annihilating [[House Proteron]], and sterilizing the [[Soromid|The Soromid]] homeworld of Sorom. The explosion left an impenetrable ghostly nebula in its wake and had rippling destabilizing effects throughout the remainder of the galaxy. No one knows what caused the Incident or why it tore through so much of the galaxy.
+At approximately GCT 593:3726.4663, Sol - the home planetary system and origin of humanity - was torn apart by a cataclysmic explosion. The explosion ripped through a wide region of the galaxy, vaporizing dozens of stars, tearing [[the Empire]] asunder, completely annihilating [[House Proteron]], and sterilizing the [[Soromid|The Soromid]] homeworld of Sorom. The explosion left an impenetrable ghostly nebula in its wake and had rippling destabilizing effects throughout the remainder of the galaxy. No one knows what caused the Incident or why it tore through so much of the galaxy.
 
 ## The Nebula
 
