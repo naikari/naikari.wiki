@@ -2,11 +2,11 @@ This is a short history of Naev's universe.
 
 # The First Growth
 
-The First Growth is seen as the true beginning of mankind's space age. Though space travel existed before this time, it was limited to Earth's immediate environs, and bore little in the way of fruit.
+The First Growth is seen as the true beginning of humankind's space age. Though space travel existed before this time, transporting humans was impractical and the technology was generally only used for robotic missions.
 
-When Earth scientists devised an effective means of crossing the interstellar void, using advanced, long-life sublight engines and a non-lethal method of cryogenic suspension, mankind began to dream big dreams. Over the course of fifty years, massive starships were constructed that could carry human life to other planets and start new colonies there. In total, twenty such ships were constructed, and eventually eleven of those managed to seed new human colonies in outer space. It was an achievement never before witnessed in human history.
+When Earth scientists devised an effective means of crossing the interstellar void, using advanced, long-life sublight engines and a non-lethal method of cryogenic suspension, massive starships were constructed that could carry human life to other planets and start new colonies there. In total, twenty such ships were constructed, and eventually eleven of those managed to seed new human colonies in outer space. It was an achievement never before witnessed in human history.
 
-For a long time, the eleven colonies were on their own, as communication with each other and with Earth was a matter of years. That would change, abruptly and dramatically.
+For a long time, the eleven colonies were on their own, as communication with each other and with Earth was a matter of years. That would change abruptly and dramatically.
 
 # The Second Growth
 
