@@ -22,7 +22,7 @@ LIBGL_ALWAYS_SOFTWARE=true ./naikari-0.1.0.AppImage
 
 ## Naikari doesn't run under Wayland.
 
-SDL doesn't use its Wayland video driver by default, but Naikari may require the Wayland video driver when run in a Wayland environment, depending on your distro. The reason for the X11 driver being the default is a bit complicated, but explained in the commit that reverted the change that would have made the Wayland video driver the default ([libsdl-org/SDL@254fcc9](https://github.com/libsdl-org/SDL/commit/254fcc90eb22bb159ab365ad956222a9c5632841)). SDL 2.0.22 has a mechanism in place to define Wayland as preferred, which should theoretically solve the issue, but older SDL versions will continue to be in use for some time, so that solution is not feasible for official builds in the short-term. We are experimenting with this as a long-term solution, however.
+SDL doesn't use its Wayland video driver by default, but Naikari may require the Wayland video driver when run in a Wayland environment, depending on your distro and/or setup (we don't know exactly what factors cause the problem). The reason for the X11 driver being the default is a bit complicated, but explained in the commit that reverted the change that would have made the Wayland video driver the default ([libsdl-org/SDL@254fcc9](https://github.com/libsdl-org/SDL/commit/254fcc90eb22bb159ab365ad956222a9c5632841)). SDL 2.0.22 has a mechanism in place to define Wayland as preferred, which should theoretically solve the issue, but older SDL versions will continue to be in use for some time, so that solution is not feasible for official builds in the short-term. In the long-term, we suspect this issue will go away on its own as things mature on the Wayland front.
 
 For now, if Naikari will not start up for you because you are using Wayland, you can fix the problem by setting the `SDL_VIDEODRIVER` environment variable to `wayland`, e.g.:
 
@@ -30,7 +30,7 @@ For now, if Naikari will not start up for you because you are using Wayland, you
 SDL_VIDEODRIVER=wayland ./naikari-0.1.0.AppImage
 ```
 
-This should work, but colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu if it occurs.
+This should work, though colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu if it occurs.
 
 # General
 
