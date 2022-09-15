@@ -2,7 +2,7 @@ Galactic Common Time (GCT) is the standard time system in Naikari. It is based o
 
 # Explanation
 
-GCT time units are all based on a standard 24-hour Earth day (known as the galactic day), which is divided into 10 galactic hours, divided into 100 galactic minutes, divided into 100 galactic seconds. Officially, all time units defined in relation to the second, which is equivalent to 0.864 Earth seconds.
+GCT time units are all based on a standard 24-hour Earth day (known as the galactic day), which is divided into 10 galactic hours, divided into 100 galactic minutes, divided into 100 galactic seconds. Officially, all time units defined in relation to the second, which is equivalent to 0.864 SI seconds.
 
 Longer time periods are expressed in terms of galactic years, which consist of a standard 360 galactic days.
 
@@ -16,7 +16,7 @@ Full GCT dates are written in the following form:
 
 The following is a chart of all time units used in Naikari along with conversions to metric Earth time.
 
-| GCT unit     | Length of Time       | Equal to (in Earth time) |
+| GCT unit     | Length of Time       | Equal to (in SI time)    |
 |:-------------|:---------------------|:-------------------------|
 | Seconds      | 1 galactic second    | 0.864 seconds            |
 | Minutes      | 100 galactic seconds | ~1 minute and 26 seconds |
