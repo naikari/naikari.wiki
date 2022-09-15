@@ -16,13 +16,13 @@ Full GCT dates are written in the following form:
 
 The following is a chart of all time units used in Naikari along with conversions to SI (real-world standard) time.
 
-| GCT unit     | Length of Time       | Equal to (in SI time)    |
-|:-------------|:---------------------|:-------------------------|
-| Seconds      | 1 galactic second    | 0.864 seconds            |
-| Minutes      | 100 galactic seconds | ~1 minute and 26 seconds |
-| Hours        | 100 galactic minutes | ~2 hours and 24 minutes  |
-| Days         | 10 galactic hours    | 24 hours                 |
-| Cycles       | 360 galactic days    | 360 days                 |
+| GCT unit| Length of Time       | Equal to (in SI time)    |
+|:--------|:---------------------|:-------------------------|
+| Seconds | 1 galactic second    | 0.864 seconds            |
+| Minutes | 100 galactic seconds | ~1 minute and 26 seconds |
+| Hours   | 100 galactic minutes | ~2 hours and 24 minutes  |
+| Days    | 10 galactic hours    | 24 hours                 |
+| Years   | 360 galactic days    | 360 days                 |
 
 # Time passage
 
