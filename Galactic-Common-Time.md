@@ -14,7 +14,7 @@ Full GCT dates are written in the following form:
 
 * GCT 493:0042.2089
 
-The following is a chart of all time units used in Naikari along with conversions to metric Earth time.
+The following is a chart of all time units used in Naikari along with conversions to SI (real-world standard) time.
 
 | GCT unit     | Length of Time       | Equal to (in SI time)    |
 |:-------------|:---------------------|:-------------------------|
