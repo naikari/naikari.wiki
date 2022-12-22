@@ -10,7 +10,7 @@ Full GCT dates are written in the following form:
 
 * GCT Y:DDD.T
 
-"Y" is the year, "DDD" is the day (always displayed as three digits), and "T" is the fraction of the day (which may contain anywhere from one to five digits, typically one – denoting hours, or three – denoting minutes). So for example, the following hypothetical date indicates year 493, day 42, minute 208 (which is about 100 years prior to The Incident):
+"Y" is the year, and "DDD" is the day (always displayed as three digits). "T" is the fraction of the day, which may contain anywhere from one to five digits, typically one (denoting hours) or three (denoting minutes). So for example, the following hypothetical date indicates year 493, day 42, minute 208 (which is about 100 years prior to The Incident):
 
 * GCT 493:042.208
 
