@@ -31,32 +31,18 @@ Install compile-time dependencies on Debian 10 or later, or Ubuntu 18.04
 or later, with:
 
 ```sh
-sudo apt install build-essential libsdl2-dev libsdl2-image-dev \
-libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libwebp-dev \
-libopenal-dev libvorbis-dev binutils-dev libiberty-dev autopoint intltool \
-libfontconfig-dev python3-pip libluajit-5.1-dev libphysfs-dev ninja-build
+sudo apt install build-essential ninja-build libsdl2-dev libsdl2-image-dev \
+    libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libwebp-dev \
+    libopenal-dev libvorbis-dev binutils-dev libiberty-dev autopoint intltool \
+    libfontconfig-dev python3-pip libluajit-5.1-dev libphysfs-dev
 sudo pip3 install meson
 ```
 
-## Gentoo
+## Arch Linux
 
 ```sh
-emerge media-libs/libsdl media-libs/sdl-image virtual/opengl\
-  dev-libs/libxml2 media-libs/freetype media-libs/libpng media-libs/openal\
-  media-libs/libvorbis sys-devel/binutils dev-libs/libzip
-```
-
-## Arch
-First make sure you have autotools and pkg-config installed:
-
-```sh
-pacman -S --needed automake autoconf autoconf-archive pkg-config
-```
-
-Then, install the dependencies:
-
-```sh
-pacman -S --needed sdl2 sdl2_image libxml2 freetype2 libpng libvorbis libzip
+pacman -S --needed meson ninja sdl2 sdl2_image libxml2 freetype2 libpng \
+    openal libvorbis libgl luajit suitesparse libunibreak physfs
 ```
 
 ## Fedora and Other RHEL-based Distributions
@@ -70,7 +56,7 @@ Then, install the dependencies:
 
 ```sh
 sudo dnf install binutils-devel fontconfig-devel freetype-devel libpng12-devel libxml2-devel \
-  libvorbis-devel libwebp-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
+    libvorbis-devel libwebp-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
 ```
 
 ## Compiling
