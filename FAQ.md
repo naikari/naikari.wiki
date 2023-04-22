@@ -118,14 +118,14 @@ Not as such. However, the Lua console (accessible with F2) allows you to modify 
 
 Some simple examples:
 
-```
+```lua
 player.pay(1000000) -- This will give you 1,000,000 credits.
 player.refuel() -- This will fully refuel your ship.
 player.teleport("Gamma Polaris") -- Teleports you to Gamma Polaris.
 ```
 And a slightly more complex set:
 
-```
+```lua
 player.pilot():setInvincible() -- Makes you invulnerable until you next reload.
 player.pilot():setInvincible(false) -- Makes you vulnerable again.
 player.pilot():setHealth(100, 100, 0) -- Restores all shield and armor, and undisables you.
