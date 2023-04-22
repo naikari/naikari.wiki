@@ -116,17 +116,22 @@ Every time you land on a planet the game automatically saves. There's no need to
 ## Are there any cheats?
 Not as such. However, the Lua console (accessible with F2) allows you to modify _many_ things, including adding credits, refuelling, and adding outfits.
 
-Two simple examples:
+Some simple examples:
 
 ```
-player.pay(1000) -- This will give you 1000 credits.
+player.pay(1000000) -- This will give you 1,000,000 credits.
 player.refuel() -- This will fully refuel your ship.
+player.teleport("Gamma Polaris") -- Teleports you to Gamma Polaris.
 ```
 And a slightly more complex set:
 
 ```
 player.pilot():setInvincible() -- Makes you invulnerable until you next reload.
 player.pilot():setInvincible(false) -- Makes you vulnerable again.
+player.pilot():setHealth(100, 100, 0) -- Restores all shield and armor, and undisables you.
+player.pilot():setEnergy(100) -- Fully recharges your battery.
+player.pilot():fillAmmo() -- Refills all of your ammo to max.
+faction.get("Empire"):setPlayerStanding(100) -- Makes your Empire standing 100%.
 ```
 
 For (much) more, see the full [Lua API][lua-api] documentation.
