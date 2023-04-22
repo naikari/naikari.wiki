@@ -20,24 +20,23 @@ First install the Naikari dependencies. They should be fairly common on most sys
 Building is faster if these are also available:
 
 * Meson
-* GLPK
 * LuaJIT
 * physfs
 * SuiteSparse (cholmod, cxsparse)
 * libunibreak
 
-## Debian Wheezy, Ubuntu 14.04 and Newer
-Naikari' compile-time dependencies can be installed in Ubuntu 16.04 and later with:
+### Debian/Ubuntu
+
+Install compile-time dependencies on Debian 10 or later, or Ubuntu 18.04
+or later, with:
 
 ```sh
 sudo apt install build-essential libsdl2-dev libsdl2-image-dev \
 libgl1-mesa-dev libxml2-dev libfreetype6-dev libpng-dev libwebp-dev \
 libopenal-dev libvorbis-dev binutils-dev libiberty-dev autopoint intltool \
-libfontconfig-dev python3-pip libglpk-dev libluajit-5.1-dev libphysfs-dev
-sudo pip3 install meson ninja
+libfontconfig-dev python3-pip libluajit-5.1-dev libphysfs-dev ninja-build
+sudo pip3 install meson
 ```
-
-If your OS's libglpk-dev is not a good one, you'll need to use the included SuiteSparse package (Meson option: `--force-fallback-for=glpk,SuiteSparse`), or `export CPPFLAGS=-I/usr/include/suitesparse` before configuring Meson.
 
 ## Gentoo
 
@@ -70,7 +69,7 @@ sudo dnf install meson ninja-build gcc
 Then, install the dependencies:
 
 ```sh
-sudo dnf install binutils-devel fontconfig-devel freetype-devel glpk-devel libpng12-devel libxml2-devel \
+sudo dnf install binutils-devel fontconfig-devel freetype-devel libpng12-devel libxml2-devel \
   libvorbis-devel libwebp-devel luajit-devel openal-soft-devel physfs-devel SDL2-devel SDL2_image-devel   
 ```
 
@@ -107,7 +106,7 @@ $ meson compile
 Found runner: ['/usr/bin/ninja']
 ninja: Entering directory `.'
 [21/196] Generating gen-desktop-entry with a custom command
-Creating new desktop-entry file 'org.naikari.naikari.desktop' using data from 'org.naikari.naikari.metainfo.xml'
+Creating new desktop-entry file 'io.github.naikari.Naikari.desktop' using data from 'io.github.naikari.Naikari.metainfo.xml'
 [40/196] Generating ldoc with a custom command
 reading configuration from ../docs/lua/config.ld
 output written to /tmp/naikari/build/docs/lua
