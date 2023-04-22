@@ -25,7 +25,7 @@ Building is faster if these are also available:
 * SuiteSparse (cholmod, cxsparse)
 * libunibreak
 
-### Debian/Ubuntu
+## Debian/Ubuntu
 
 Install compile-time dependencies on Debian 10 or later, or Ubuntu 18.04
 or later, with:
