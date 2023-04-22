@@ -122,6 +122,7 @@ Some simple examples:
 player.pay(1000000) -- This will give you 1,000,000 credits.
 player.refuel() -- This will fully refuel your ship.
 player.teleport("Gamma Polaris") -- Teleports you to Gamma Polaris.
+player.outfitAdd("Turbolaser", 6) -- Adds 6 Turbolasers to your owned outfits.
 ```
 And a slightly more complex set:
 
