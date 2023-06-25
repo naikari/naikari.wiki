@@ -67,6 +67,25 @@ That said, if someone wants to implement it, we are not opposed to accepting a c
 ## Will the game ever be done in 3D?
 Naev, which is upstream of Naikari, has been working on supporting rendering ships as 3-D models. Supposedly the 3-D model rendering works, although sprites are still being used. We are willing to accept contributions toward fixing remaining problems and pulling improvements to the 3-D code from upstream, but have no plans to directly work on the problem at this time due to limited resources and other tasks being a higher priority.
 
+## Why are there umlauts in the subtitle ("Eye of Chaös") and throughout the game?
+
+That's actually a diaeresis, not an umlaut, and it has a different meaning. An umlaut (as used in languages like German) modifies the pronunciation of a single vowel. By contrast, a diaeresis doesn't modify pronunciation; rather, it indicates that two consecutive vowels (like the "a" and "o" in "Chaös") are pronounced separately, rather than as a unit.
+
+Naikari uses this convention, which most people consider antiquated or "obsolete", as a matter of style as of version 0.8.0. To be more specific, we use it for any [vowel hiatus](https://en.wikipedia.org/wiki/Vowel_hiatus) which is made up of one of the following pairs of letters:
+
+* "ai" (as in "naïve")
+* "ao" (as in "chaös")
+* "ea" (as in "areä")
+* "ee" (as in "reëxamine")
+* "ei" (as in "deïty")
+* "eu" (as in "museüm")
+* "oa" (as in "koäla")
+* "oe" (as in "goër")
+* "oi" (as in "goïng")
+* "oo" (as in "coöperate")
+
+We also spell "reinforce" as "reënforce".
+
 ## Launch Options
 
 These are all known launch options for Naikari when run from the commandline:
