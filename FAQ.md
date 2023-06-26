@@ -81,7 +81,6 @@ Naikari uses this convention, which most people consider antiquated or "obsolete
 * "eu" (as in "museüm")
 * "oa" (as in "koäla")
 * "oe" (as in "goër")
-* "oi" (as in "goïng")
 * "oo" (as in "coöperate")
 
 We also spell "reinforce" as "reënforce".
