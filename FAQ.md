@@ -128,8 +128,6 @@ Saves and screenshots can be found in the saves and screenshots directories, res
 
 
 # Gameplay
-## How do I save?
-Every time you land on a planet the game automatically saves. There's no need to actively save.
 
 ## Are there any cheats?
 Not as such. However, the Lua console (accessible with F2) allows you to modify _many_ things, including adding credits, refuelling, and adding outfits.
