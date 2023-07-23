@@ -40,7 +40,7 @@ In short, the reason for the fork is irreconcilable disagreements with Naev's le
 
 ## How does Naikari differ from Naev?
 
-That's a difficult question to answer because Naikari doesn't define itself in relation to the current Naev project. Naikari's only relation to Naev is past versions. In fact, Naikari is so different from current Naev versions that there are significant API incompatibilities between the two. That said, following is a list of the changes we feel are most notable between the two projects as of Naev 0.10 and Naikari 0.8:
+That's a difficult question to answer because Naikari doesn't define itself in relation to the current Naev project. Naikari's only relation to Naev is past versions. In fact, Naikari is so different from current Naev versions that there are significant API incompatibilities between the two. That said, following is a list of the changes we feel are most notable between the two projects as of Naev 0.10 and Naikari 0.9:
 
 * Naev has been adding things which, we believe, amount to feature creep. This is the primary reason Naikari was forked from Naev in the first place. Some examples include: the visual novel system, the stealth mechanic, "safe" lanes / patrol routes, pirate sub-factions, more complicated gimmick-based outfits, a proliferation of minigames, and even a skill tree system for Soromid ships. Naikari doesn't have any of these things; they've been deliberately excluded or (in some earlier cases) removed. We believe in making a solid, cohesive, well-designed, and accessible game above all else.
 * Naev has been adding visual flourishes, such as the damage effect and new star background, which Naikari (intentionally) foregoes. For Naikari, we prefer a clean, simple design. This also has a side-effect of making Naev significantly less efficient than Naikari, which may make Naev run slow on older hardware that Naikari runs fine on.
@@ -55,7 +55,7 @@ That's a difficult question to answer because Naikari doesn't define itself in r
 * Naikari's universe has been completely overhauled to better reward exploration, primarily by making the outfits and ships available differ by region a lot more than they did previously.
 * Hypergates (a sort of fast travel system) work differently. In Naev, hypergates are special "space objects" where you pay a fee to teleport to the other hypergates, activated when "Chapter 1" begins (which happens after either a lot of missions or a lot of special mining has been done). Naikari's hypergates, on the other hand, are standard jump points that simply lead to a central hub system called the "Hypergate Zone", with each hypergate opening up one at a time as you become known to its respective faction (that is to say, when your reputation with the faction is at least 20%, or less than -20%).
 * Naikari has removed clutter from the news feed. Naev's changelog claims that version 0.10's news has been "revamped" to "relate more with current events", but nearly all news entries in Naev 0.10 are still randomly generated filler entries that have almost no relevance to the player. In Naikari, every news article shown at the bar has relevance to the player, usually by telling the player about a mission they can go on, hinting at a place that they should go, or expanding the game's lore.
-* We've been making interface improvements to Naikari. There's still work to do (for example, [Issue #8](https://github.com/naikari/naikari/issues/8)), but a lot of improvements have already been made, including the ability to sell outfits from the Equipment screen, a better aiming helper, better default controls with automatic weapon handling, and better colorblind accessibility.
+* Naikari's interface has been significantly improved. The default GUI, Neo, is one that combines the strengths of the "Slim" and "Brushed" GUIs. Other improvements include the ability to sell outfits from the Equipment screen, a better aiming helper, better default controls with automatic weapon handling, a redesigned mission computer, a redesigned commodity exchange, and better colorblind accessibility.
 
 This is not a comprehensive list, of course, and since we are not involved with the Naev project, there may be differences we aren't aware of. However, this should hopefully give a good general idea.
 
@@ -81,8 +81,6 @@ Naikari uses this convention, which most people consider antiquated or "obsolete
 * "eu" (as in "museüm")
 * "oa" (as in "koäla")
 * "oo" (as in "coöperate")
-
-We also spell "reinforce" as "reënforce".
 
 ## Launch Options
 
