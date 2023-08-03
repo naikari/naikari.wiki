@@ -74,7 +74,6 @@ That's actually a diaeresis, not an umlaut, and it has a different meaning. An u
 Naikari uses this convention, which most people consider antiquated or "obsolete", as a matter of style. To be more specific, we use it for any [vowel hiatus](https://en.wikipedia.org/wiki/Vowel_hiatus) which is made up of one of the following pairs of letters:
 
 * "ai" (as in "naïve")
-* "ea" (as in "areä")
 * "ee" (as in "reëxamine")
 * "oa" (as in "koäla")
 * "oo" (as in "coöperate")
