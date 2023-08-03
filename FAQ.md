@@ -80,6 +80,17 @@ Naikari uses this convention, which most people consider antiquated or "obsolete
 
 Naikari also makes use of the grave accent within the context of the Siriusites: they have a special class called the "touchèd". The grave accent here indicates that the letter is pronounced where it normally wouldn't be, as in the real English words "learnèd" and "blessèd".
 
+## I found a misspelling!
+
+While American English spelling is generally used, Naikari intentionally uses some spellings that are generally regarded as "incorrect". Here is a list:
+
+* "Thô": An alternate spelling of "though". The circumflex is a call-back to a period of time when "-ough" was occasionally respelled "-ô" to save on paper.
+* "Thru": A popular alternative spelling of "through".
+* "Miniscule": A common alternate spelling of "minuscule" which is usually regarded as an error.
+* "Persue": A common "misspelling" of "pursue".
+
+We intentionally chose these spellings just because we like them better. This is especially the case for "thru" and "thô", as these alternative spellings avoid both of these words looking so similar to each other and to "thorough".
+
 ## Launch Options
 
 These are all known launch options for Naikari when run from the commandline:
