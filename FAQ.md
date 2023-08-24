@@ -12,13 +12,15 @@ Please refer to the following [Apple Support Article (HT202491)](https://support
 ## Sound doesn't work on Windows.
 Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from [here](https://www.openal.org/downloads/).
 
-## My GPU is too old for Naikari or doesn't render Naikari properly.
+## My GPU doesn't render Naikari properly.
 
 While not ideal, on Linux, you can run Naikari in software mode if absolutely necessary by setting the `LIBGL_ALWAYS_SOFTWARE` environment variable to `true`:
 
 ```sh
 LIBGL_ALWAYS_SOFTWARE=true ./naikari-0.10.0.AppImage
 ```
+
+It's plausible that this method could also resolve hardware compatibility issues, but we can't guarantee this.
 
 ## Naikari doesn't run under Wayland.
 
