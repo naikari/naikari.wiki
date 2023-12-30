@@ -98,6 +98,7 @@ While American English spelling is generally used, Naikari intentionally uses so
 * "Thru": A popular alternative spelling of "through".
 * "Miniscule": A common alternate spelling of "minuscule" which is usually regarded as an error.
 * "Persue": A common "misspelling" of "pursue".
+* "Rondévu": A different spelling for "rendezvous" we made up.
 
 We intentionally chose these spellings just because we like them better. This is especially the case for "thru" and "thô", as these alternative spellings avoid both of these words looking so similar to each other and to "thorough".
 
