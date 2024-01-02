@@ -48,6 +48,10 @@ This should work, though colors may be distorted depending on your system; you c
 
 # General
 
+## Where does the name "Naikari" come from?
+
+"Naikari" was picked as a portmantô of the Japanese words ない ("Nai" – is not) and 光 ("Hikari" – light).
+
 ## Why was Naikari forked from Naev?
 
 In short, the reason for the fork is irreconcilable disagreements with Naev's lead developer over the direction the project should go and what kind of game it should be. Naikari is simply us continuing the same work we were doing for Naev previously.
