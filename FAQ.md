@@ -108,11 +108,12 @@ Naikari also makes use of the grave accent within the context of the Siriusites:
 
 While American English spelling is generally used, Naikari intentionally uses some spellings that are generally regarded as "incorrect". Here is a list:
 
-* "Thô": An alternate spelling of "though". The circumflex is a call-back to a period of time when "-ough" was occasionally respelled "-ô" to save on paper.
-* "Thru": A popular alternative spelling of "through".
+* "Halapenyo": An anglicized spelling of "jalapeño" we made up.
 * "Miniscule": A common alternate spelling of "minuscule" which is usually regarded as an error.
 * "Persue": A common "misspelling" of "pursue".
 * "Rondévu": A different spelling for "rendezvous" we made up.
+* "Thô": An alternate spelling of "though". The circumflex is a call-back to a period of time when "-ough" was occasionally respelled "-ô" to save on paper.
+* "Thru": A popular alternative spelling of "through".
 
 We intentionally chose these spellings just because we like them better. This is especially the case for "thru" and "thô", as these alternative spellings avoid both of these words looking so similar to each other and to "thorough".
 
