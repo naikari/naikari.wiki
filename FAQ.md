@@ -88,9 +88,6 @@ In short, no. Naikari is designed in such a way that the rate of passage of time
 
 That said, if someone wants to implement it, we are not opposed to accepting a contribution adding either a sort of cooperative gameplay with additional players piloting escort ships, or a sort of deathmatch gameplay mode. These sorts of minor multiplayer additions would be feasible.
 
-## Will the game ever be rendered in 3D?
-Naev, which Naikari was originally forked from, has been working on supporting rendering ships as 3-D models. Supposedly the 3-D model rendering works, although sprites are still being used. We are willing to accept contributions toward fixing remaining problems and pulling improvements to the 3-D code from upstream, but have no plans to directly work on the problem at this time due to limited resources and other tasks being a higher priority. The only true benefit 3-D rendering would give us is slightly decreased download size (likely about a 50 MB difference) and decreased VRAM usage (likely a difference somewhere in the range of 50–500 MB).
-
 ## Why are there umlauts throughout the game?
 
 That's actually a diaeresis, not an umlaut, and it has a different meaning. An umlaut (as used in languages like German) modifies the pronunciation of a single vowel. By contrast, a diaeresis doesn't modify pronunciation; rather, it indicates that two consecutive vowels (like the "a" and "i" in "naïve") are pronounced separately, rather than as a unit.
