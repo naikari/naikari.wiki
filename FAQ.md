@@ -3,12 +3,6 @@
 ## How can I live on the bleeding edge?
 You can grab nightly releases on the [nightly release](https://github.com/naikari/naikari/releases/tag/nightly) page, which is automatically rebuilt at roughly UTC 09:00 every day. Note that this build is likely to contain some bugs and save files may break in between nightlies.
 
-## I see a warning message and can’t run Naikari on MacOS!
-
-As Naikari is not digitally signed and notarized or on the Mac App Store, you will receive this error.
-
-Please refer to the following [Apple Support Article (HT202491)](https://support.apple.com/en-ca/HT202491) to allow you to run Naikari.
-
 ## Sound doesn't work on Windows.
 Some Windows sound drivers don't provide OpenAL. If you have no sound, download and install OpenAL from [here](https://www.openal.org/downloads/).
 
