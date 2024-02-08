@@ -38,7 +38,7 @@ For now, if Naikari will not start up for you because you are using Wayland, you
 SDL_VIDEODRIVER=wayland ./naikari-0.1.0.AppImage
 ```
 
-This should work, though colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu if it occurs.
+This should work, thô colors may be distorted depending on your system; you can correct this by adjusting gamma in the Options menu if it occurs.
 
 # General
 
