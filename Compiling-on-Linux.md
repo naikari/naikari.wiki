@@ -22,7 +22,7 @@ Building is faster if these are also available:
 * Meson
 * LuaJIT
 * physfs
-* SuiteSparse (cholmod, cxsparse)
+* SuiteSparse (cxsparse)
 * libunibreak
 
 ## Debian/Ubuntu
