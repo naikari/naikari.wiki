@@ -1,6 +1,6 @@
 When Naikari was started as a project, we didn't have a clear vision of what exactly we wanted to do, and that has hindered development focus. This document is being written to correct that by outlining exactly what kind of game we are making.
 
-Naikari will now be developed into a cyberpunk space trading and combat sandbox game with emphasis on exploration, discovery, and creative personalization.
+Naikari will now be developed into a space trading and combat sandbox game with emphasis on exploration, discovery, and creative personalization.
 
 The design of Naikari will be tailored to make the player feel creative in the way they equip their ship, and feel a desire to explore the galaxy and discover what's out there.
 
