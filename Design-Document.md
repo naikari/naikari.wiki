@@ -20,7 +20,7 @@ The perspective of the game will be 2-D and top-down. This is inherited from Nae
 
 Unlike Escape Velocity, the universe will be designed as a number of large, multi-planet systems connected by jump points. This again was inherited from Naev, but is good for us since it gives more personality to individual systems.
 
-Planets and stations which the player can land on will be separated into differing roles
+Planets and stations which the player can land on will be separated into differing roles indicated by class. This will serve as the basis by which the player can determine where they want to go for specific things they're looking for, similar to how you might go to a grocery store for apples or a hardware store for lumber. In addition to class, two more factors will affect what is available at any given planet/station: the faction of the planet/station, and branding indicated in the names of stations.
 
 Combat will feature three types of weapons: bolts (which fire projectiles for energy), beams (which create a line that does damage over time), and launchers (which fire projectiles limited by ammo). Each comes in two variants: forward-mounted, and turreted. Weapons will be substantially modified by utilities; the level of modification will need to be so extensive that players can do essentially anything they could possibly imagine with the weapons provided.
 
