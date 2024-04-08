@@ -48,24 +48,11 @@ This should work, thô colors may be distorted depending on your system; you can
 
 ## Why was Naikari forked from Naev?
 
-In short, the reason for the fork is irreconcilable disagreements with Naev's lead developer over the direction the project should go and what kind of game it should be. Naikari is simply us continuing the same work we were doing for Naev previously.
+In short, the reason for the fork is irreconcilable disagreements with Naev's lead developer over the direction the project should go and what kind of game it should be. It took us longer than we'd like to admit to fully realize what it was we originally saw as potential in Naev, but we want to realize that potential in a way that we don't think Naev can.
 
 ## How does Naikari differ from Naev?
 
-That's a difficult question to answer because Naikari doesn't define itself in relation to the current Naev project. Naikari's only relation to Naev is past versions. In fact, Naikari is so different from current Naev versions that there are significant API incompatibilities between the two.
-
-The most significant difference between Naev and Naikari is what each project's intention is. In our years contributing to the Naev project, we never actually learned what exactly Naev's design direction is supposed to be, but what we do know is that it's modeled after Escape Velocity, just like Endless Sky is; that its writing is largely unserious and played for laughs; and that it's supposedly an "RPG".
-
-Naikari, on the other hand, isn't based on Escape Velocity at all, and we haven't even played Escape Velocity before. It's of course indirectly influenced by Escape Velocity, but our actual intention for Naikari is for it to be a freeform mystery game, with writing similar to something like Star Control 2 (The Ur-Quan Masters) or The Expanse. We've been transforming Naev's Escape Velocity derived system into something of a hybrid between Endless Sky and Starsector, and the intention is to then use that (which is intended to be a solid freeform space trading and mercenary core gameplay loop) to deliver a compelling mystery.
-
-These differing design philosophies lead to a number of significant differences between the two games (as of Naikari 0.11):
-
-* Where Naev uses measures like standing caps, "chapters", and withholding ships and weapons to force progression thru the storyline, Naikari doesn't contain any such restrictions on gameplay. If you wanted to, you could entirely ignore Naikari's story and still have access to high-end ships and weapons. We prefer a more natural story progression system, more similar to what Star Control II does.
-* In our quest to embrace the larger systems inherited from Naev while fixing its problems, Naikari's combat system has been substantially overhauled. Weapon ranges are much longer, and bounties are awarded automatically as a reward for winning battles.
-* Taking a page from Starsector, we've been making spontaneous system events more common in Naikari to make the large systems more interesting.
-* Where Naev opens with an opaque tutorial and sends the player wandering, Naikari instead begins by leading the player into a questline which naturally teaches how to play (via what's known as a hidden tutorial) within a mystery plot about the expansion of pirate activity.
-
-Other than that, Naikari has gotten a lot of polish from us ever since we started the project. Polish isn't especially flashy or headline-grabbing, but it's important for cultivation of an enjoyable experience in any game. Some examples of polish include overhauls to the interface, a decluttered news feed, a clearer "radar range" system, improved distribution of outfits thruout the universe, and much fewer "dead-end" systems.
+As of Naikari 0.12.0, the differences are not likely to be all that impressive. They include such things as interface overhauls, quality-of-life touches, and story changes. For the upcoming 0.13.0 release, we're more-or-less completely restarting work on the game from the ground up and putting an emphasis on player creativity, freedom, and exploration. For more information, see [Giving Naikari a massive makeover](https://github.com/naikari/naikari/discussions/25).
 
 ## Is there any collaboration between the Naev and Naikari projects?
 
