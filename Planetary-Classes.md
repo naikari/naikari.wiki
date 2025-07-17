@@ -23,7 +23,7 @@ Naikari planetary classes are based on [Star Trek planetary classes](https://ste
 * Class Y: Toxic (very hot and/or toxic, inhospitable, containing valuable minerals)
 * Class Z: Shattered (formerly hospitable planet which has become hot and/or toxic and inhospitable)
 
-Stations, on the other hand, have 2-character class names which all start with Σ, with the suffix indicating the type of station. The station classes are:
+Stations, on the other hand, have 2-character class names which all start with Σ, with the suffix indicating the type of station.
 
 * Class Σf: Fuel (basic refueling)
 * Class Σr: Sports and Recreation Goods (civilian upgrades for sports/recreation)
