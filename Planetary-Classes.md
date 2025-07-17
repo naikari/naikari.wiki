@@ -1,14 +1,5 @@
 Naikari planetary classes are based on [Star Trek planetary classes](https://stexpanded.fandom.com/wiki/Planet_classifications).
 
-Station classes:
-
-* Class 0: Civilian stations and small outposts
-* Class 1: Major military stations and outposts
-* Class 2: Pirate strongholds
-* Class 3: Collective stations
-
-Planet classes:
-
 * Class A: Geothermal (partially molten)
 * Class B: Geomorteus (partially molten, high temperature; Mercury-like)
 * Class C: Geoinactive (low temperature)
@@ -31,3 +22,14 @@ Planet classes:
 * Class X: Demon (very hot and/or toxic, inhospitable)
 * Class Y: Toxic (very hot and/or toxic, inhospitable, containing valuable minerals)
 * Class Z: Shattered (formerly hospitable planet which has become hot and/or toxic and inhospitable)
+
+Stations, on the other hand, have 2-character class names which all start with Σ, with the suffix indicating the type of station. The station classes are:
+
+* Class Σf: Fuel (basic refueling)
+* Class Σr: Sports and Recreation Goods (civilian upgrades for sports/recreation)
+* Class Σt: Tourism Goods (civilian upgrades for tourism)
+* Class Σc: Courier Cargo Goods (trader upgrades for time-sensitive cargo)
+* Class Σb: Bulk Cargo Goods (trader upgrades for bulk cargo)
+* Class Σh: Hunting Goods (mercenary upgrades for bounty hunting)
+* Class Σp: Police Goods (mercenary upgrades for government contracts)
+* Class Σw: Warfare Goods (military upgrades)
