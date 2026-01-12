@@ -25,11 +25,9 @@ Naikari planetary classes are based on [Star Trek planetary classes](https://ste
 
 Stations, on the other hand, have 2-character class names which all start with Σ, with the suffix indicating the type of station.
 
-* Class Σf: Fuel (basic refueling)
-* Class Σr: Sports and Recreation Goods (civilian upgrades for sports/recreation)
-* Class Σt: Tourism Goods (civilian upgrades for tourism)
-* Class Σc: Courier Cargo Goods (trader upgrades for time-sensitive cargo)
-* Class Σb: Bulk Cargo Goods (trader upgrades for bulk cargo)
-* Class Σh: Hunting Goods (mercenary upgrades for bounty hunting)
-* Class Σp: Police Goods (mercenary upgrades for government contracts)
-* Class Σw: Warfare Goods (military upgrades)
+* Class Σf: Fuel Center
+* Class Σr: Sports and Recreation Center
+* Class Σt: Tourism Center
+* Class Σc: Cargo Center
+* Class Σh: Hunting Center
+* Class Σw: Warfare Station
