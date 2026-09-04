@@ -56,13 +56,7 @@ As of Naikari 0.12.0, the differences are not likely to be all that impressive. 
 
 ## Is there any collaboration between the Naev and Naikari projects?
 
-No.
-
-When we (Diligent Circle, Naikari's lead developer) started this project, we initially attempted to continue collaborating with the Naev project. This naturally gradually decreased over time as the projects diverged and the two projects became less and less compatible, but we entirely ceased submitting pull requests when in [Naev PR #1801](https://github.com/naev/naev/pull/1801), Naev's lead developer, bobbens, accused us of taking a "narrow and egotistical view of open-source development", not acting in good faith, and "knowingly" risking "introducing bugs to Naev". All of these accusations were in response to a sentence we included in the PR which stated that the bugfix the PR was for may have not covered cases that weren't shared between the two projects.
-
-After this, we continued to participate in some discussions on Naev's issue tracker and Discord server, but were banned both from Naev's GitHub page and from Naev's Discord server for our posts under [Naev Issue #2062](https://github.com/naev/naev/issues/2062) expressing disagreement over sound design. The reason we were banned wasn't for any actual violation of Naev's Code of Conduct; rather, bobbens claimed that our "insistence" was "toxic" and ordered us to "refrain from non-productive discussion". When we responded to that by complaining that bobbens was actually in violation of his own Code of Conduct on the grounds that he had launched a series of personal attacks at us, and complaining that he was abusing his power as a community leader, he blocked us from Naev's GitHub page, indicating said response as the reason. A few moments later, he also banned us from the Naev Discord server.
-
-Given our experience with Naev's lead developer, bobbens, which is succinctly summarized by our final interaction with him in Issue #2062, even if we're unbanned from Naev's GitHub page and Discord server, we have no further intention of collaborating with him.
+No. There is no interest in such collaboration, and even if there was, it isn't possible as Naev's codebase has changed so thoroughly that nothing is compatible between the two projects anymore.
 
 ## Will there be multiplayer?
 In short, no. Naikari is designed in such a way that the rate of passage of time is routinely adjusted as a part of its normal gameplay. This makes any sort of multiplayer impractical without completely redesigning the game. Endless Sky, whose design is somewhat similar to Naikari's, is likely more suited to being turned into a multiplayer game than Naikari ever will be.
@@ -79,8 +73,6 @@ Naikari uses this convention, which most people consider antiquated or "obsolete
 * "ee" (as in "reëxamine")
 * "oa" (as in "koäla")
 * "oo" (as in "coöperate")
-
-Naikari also makes use of the grave accent within the context of the Siriusites: they have a special class called the "touchèd". The grave accent here indicates that the letter is pronounced where it normally wouldn't be, as in the real English words "learnèd" and "blessèd".
 
 ## I found a misspelling!
 
